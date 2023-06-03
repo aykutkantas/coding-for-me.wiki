@@ -7,9 +7,7 @@ Before, requirements were written in issue #5, they are written here too.
 **User:** User of our system
 
 **1. General (Non Functional) System Requirements**
-
 1.1. The system shall support all web browsers (Google Chrome, Microsoft Edge, Mozilla Firefox, etc.)
-
 1.2. The system shall response in max 3 seconds when user clicked any button.
 1.3. The system shall present high security protocols for GDPR and users' accounts protection.
 1.4. The system shall perform without failure in 98% of story entries during three weeks.
